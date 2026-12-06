@@ -18,6 +18,5 @@ Currently I study CSE @ TU Delft.
 
 ### A Bit About Me
 
-- ⛰️ My free time is evenly split between aggressively hugging plastic rocks and missing three-pointers.
-- 🧱 I like building multiple projects at once, especially the useless once.
-- 🤠 Prone to extreme rabbit-hole learning on random trivia, but my safe words are "Cloud," "Databases," and "DevOps."
+- ⛰️ I love bouldering and bball
+- 🧱 I have multiple projects at once, and I haven't finished any of them
